@@ -1,0 +1,2 @@
+# Importante. Leer esto
+Aquí aparecerá todo lo relacionado con la escritura y el desarrollo de la Visual Novel, desde relatos, manuscritos, notas en un cuaderno hasta ideas de desarrollo, notas de Brainstorming, discusiones de trama y desarrollo de personajes, escritura sobre trama y personajes y como estructurar de la mejor manera posible toda la parte de la escritura para que no se convierta en un embolado.

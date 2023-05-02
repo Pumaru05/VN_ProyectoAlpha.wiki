@@ -1,2 +1,2 @@
-# Tablón de Anuncios
-Aquí aparecerán desde la más reciente hasta la más antigua publicación. Desde noticias, cartas de autora y pequeñas correcciones hasta cambios en el código, inserciones de archivos importantes y hasta cambios bruscos y/o hiatus y parones por vacaciones en el proyecto.
+# Importante. Leer esto
+Aquí aparecerán desde la más reciente hasta la más antigua publicación. Desde noticias, cartas de autora y pequeñas correcciones hasta cambios en el código, inserciones de archivos importantes hasta cambios bruscos y/o hiatus y parones por vacaciones en el proyecto.
